@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ритуальное бюро «Вечность» в Батайске — организация похорон под ключ, памятники, катафалк, кремация. Работаем круглосуточно, без выходных. Бесплатная консультация.">
+  <meta name="keywords" content="ритуальные услуги Батайск, похоронное бюро, организация похорон, памятники гранит, катафалк">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2a2a2e">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Вечность — ритуальное бюро полного цикла в Батайске">
+  <meta property="og:description" content="Помощь в организации прощания. Полный цикл услуг, прозрачные цены, работаем 24/7. Бесплатная консультация.">
+  <meta property="og:url" content="https://ritualnie-uslugi-bataysk.clients.site/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&h=630&fit=crop&q=80">
+
+  <title>Вечность — ритуальное бюро полного цикла | Батайск, 24/7</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --graphite: #2a2a2e;
+      --anthracite: #1e1e22;
+      --charcoal: #3d3d42;
+      --beige: #c4b5a0;
+      --beige-light: #d9cfc0;
+      --ivory: #f5f0e8;
+      --ivory-dark: #ebe4d8;
+      --bronze: #8a7355;
+      --bronze-light: #a68968;
+      --text-primary: #2a2a2e;
+      --text-secondary: #5c5c62;
+      --text-muted: #7a7a80;
+      --white: #faf8f5;
+      --shadow: 0 4px 24px rgba(30, 30, 34, 0.08);
+      --shadow-lg: 0 12px 48px rgba(30, 30, 34, 0.12);
+      --radius: 4px;
+      --radius-lg: 8px;
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Manrope', system-ui, sans-serif;
+      --header-height: 72px;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      font-weight: 400;
+      color: var(--text-primary);
+      background-color: var(--ivory);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color var(--transition), opacity var(--transition);
+    }
+
+    ul { list-style: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Typography */
+    .display {
+      font-family: var(--font-display);
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+    }
+
+    h1.display { font-size: clamp(2.25rem, 6vw, 3.75rem); }
+    h2.display { font-size: clamp(1.875rem, 4.5vw, 2.75rem); }
+    h3.display { font-size: clamp(1.375rem, 3vw, 1.75rem); }
+
+    .section-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--bronze);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-desc {
+      font-size: 1.0625rem;
+      color: var(--text-secondary);
+      max-width: 580px;
+      line-height: 1.7;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.875rem 1.75rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      border: none;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .btn--primary {
+      background: var(--bronze);
+      color: var(--white);
+    }
+
+    .btn--primary:hover {
+      background: var(--bronze-light);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--ivory);
+      border: 1px solid rgba(245, 240, 232, 0.45);
+    }
+
+    .btn--outline:hover {
+      background: rgba(245, 240, 232, 0.08);
+      border-color: rgba(245, 240, 232, 0.7);
+    }
+
+    .btn--ghost {
+      background: transparent;
+      color: var(--bronze);
+      border: 1px solid var(--beige);
+      padding: 0.75rem 1.5rem;
+    }
+
+    .btn--ghost:hover {
+      background: var(--ivory-dark);
+      border-color: var(--bronze-light);
+    }
+
+    .btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    /* Header */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      height: var(--header-height);
+      background: rgba(245, 240, 232, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(196, 181, 160, 0.25);
+      transition: box-shadow var(--transition);
+    }
+
+    .header--scrolled {
+      box-shadow: var(--shadow);
+    }
+
+    .header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .logo__name {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: var(--graphite);
+      letter-spacing: 0.04em;
+    }
+
+    .logo__tagline {
+      font-size: 0.6875rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    .nav {
+      display: none;
+    }
+
+    .nav__list {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav__link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .nav__link:hover { color: var(--bronze); }
+
+    .header__phone {
+      display: none;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--graphite);
+    }
+
+    .header__phone:hover { color: var(--bronze); }
+
+    .header__phone svg {
+      width: 16px;
+      height: 16px;
+      color: var(--bronze);
+    }
+
+    .burger {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 32px;
+      height: 32px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 4px;
+    }
+
+    .burger span {
+      display: block;
+      width: 100%;
+      height: 1.5px;
+      background: var(--graphite);
+      transition: transform var(--transition), opacity var(--transition);
+    }
+
+    .burger--open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .burger--open span:nth-child(2) { opacity: 0; }
+    .burger--open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    .mobile-nav {
+      position: fixed;
+      top: var(--header-height);
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: var(--ivory);
+      z-index: 99;
+      padding: 2rem 1.25rem;
+      transform: translateX(100%);
+      transition: transform var(--transition);
+      overflow-y: auto;
+    }
+
+    .mobile-nav--open { transform: translateX(0); }
+
+    .mobile-nav__list {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+    }
+
+    .mobile-nav__link {
+      display: block;
+      padding: 1rem 0;
+      font-size: 1.125rem;
+      font-family: var(--font-display);
+      color: var(--graphite);
+      border-bottom: 1px solid var(--ivory-dark);
+    }
+
+    .mobile-nav__phone {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 2rem;
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: var(--bronze);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding-top: var(--header-height);
+      overflow: hidden;
+    }
+
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero__bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero__overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        135deg,
+        rgba(30, 30, 34, 0.78) 0%,
+        rgba(42, 42, 46, 0.55) 50%,
+        rgba(30, 30, 34, 0.65) 100%
+      );
+    }
+
+    .hero__content {
+      position: relative;
+      z-index: 1;
+      padding: 3rem 0 5rem;
+      max-width: 680px;
+    }
+
+    .hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.375rem 0.875rem;
+      background: rgba(138, 115, 85, 0.25);
+      border: 1px solid rgba(166, 137, 104, 0.35);
+      border-radius: 100px;
+      font-size: 0.8125rem;
+      color: var(--beige-light);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero__badge-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--bronze-light);
+      animation: pulse 2.5s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .hero h1 {
+      color: var(--ivory);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero__subtitle {
+      font-size: 1.0625rem;
+      color: rgba(245, 240, 232, 0.85);
+      line-height: 1.75;
+      margin-bottom: 2.25rem;
+      max-width: 520px;
+    }
+
+    .hero__actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+    }
+
+    .hero__note {
+      margin-top: 2rem;
+      font-size: 0.875rem;
+      color: rgba(245, 240, 232, 0.55);
+    }
+
+    /* Sections common */
+    section {
+      padding: 4.5rem 0;
+    }
+
+    .section-header {
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header--center {
+      text-align: center;
+    }
+
+    .section-header--center .section-desc {
+      margin: 0 auto;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1),
+                  transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Support */
+    .support {
+      background: var(--white);
+    }
+
+    .support__grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .support__image {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+
+    .support__image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 15%;
+    }
+
+    .support__image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(138, 115, 85, 0.2);
+      border-radius: var(--radius-lg);
+      pointer-events: none;
+    }
+
+    .support__text p {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      font-size: 1.0625rem;
+    }
+
+    .support__text p:last-child { margin-bottom: 0; }
+
+    /* Solution */
+    .solution {
+      background: var(--anthracite);
+      color: var(--ivory);
+    }
+
+    .solution .section-label { color: var(--beige); }
+    .solution .section-desc { color: rgba(245, 240, 232, 0.7); }
+
+    .solution__steps {
+      display: grid;
+      gap: 1.5rem;
+      margin-top: 1rem;
+    }
+
+    .step {
+      display: flex;
+      gap: 1.25rem;
+      padding: 1.5rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(196, 181, 160, 0.12);
+      border-radius: var(--radius-lg);
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .step:hover {
+      background: rgba(255, 255, 255, 0.06);
+      border-color: rgba(166, 137, 104, 0.25);
+    }
+
+    .step__num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--bronze-light);
+      line-height: 1;
+      flex-shrink: 0;
+      width: 2.5rem;
+    }
+
+    .step__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 500;
+      margin-bottom: 0.375rem;
+      color: var(--ivory);
+    }
+
+    .step__text {
+      font-size: 0.9375rem;
+      color: rgba(245, 240, 232, 0.65);
+      line-height: 1.65;
+    }
+
+    /* Benefits */
+    .benefits {
+      background: var(--ivory-dark);
+    }
+
+    .benefits__grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .benefit {
+      padding: 1.75rem;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(196, 181, 160, 0.2);
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+
+    .benefit:hover {
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+    }
+
+    .benefit__icon {
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--ivory-dark);
+      border-radius: var(--radius);
+      margin-bottom: 1rem;
+      color: var(--bronze);
+    }
+
+    .benefit__icon svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .benefit__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .benefit__text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Services */
+    .services {
+      background: var(--white);
+    }
+
+    .services__grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--ivory);
+      border: 1px solid rgba(196, 181, 160, 0.2);
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+
+    .service-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-3px);
+    }
+
+    .service-card__img {
+      height: 180px;
+      overflow: hidden;
+    }
+
+    .service-card__img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transition: transform 0.6s ease;
+    }
+
+    .service-card:hover .service-card__img img {
+      transform: scale(1.04);
+    }
+
+    .service-card__body {
+      padding: 1.5rem;
+    }
+
+    .service-card__title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+    }
+
+    .service-card__text {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.65;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      background: var(--graphite);
+      color: var(--ivory);
+    }
+
+    .testimonials .section-label { color: var(--beige); }
+    .testimonials .section-desc { color: rgba(245, 240, 232, 0.65); }
+
+    .testimonials__grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .testimonial {
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(196, 181, 160, 0.1);
+      border-radius: var(--radius-lg);
+      position: relative;
+    }
+
+    .testimonial__quote {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-style: italic;
+      line-height: 1.7;
+      color: rgba(245, 240, 232, 0.9);
+      margin-bottom: 1.25rem;
+    }
+
+    .testimonial__quote::before {
+      content: '\201C';
+      font-size: 2.5rem;
+      color: var(--bronze);
+      line-height: 0;
+      display: block;
+      margin-bottom: 0.75rem;
+      opacity: 0.6;
+    }
+
+    .testimonial__author {
+      font-size: 0.8125rem;
+      color: var(--beige);
+      letter-spacing: 0.04em;
+    }
+
+    /* About */
+    .about {
+      background: var(--ivory);
+    }
+
+    .about__grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .about__stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .about__photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      margin-bottom: 1rem;
+      border: 1px solid rgba(196, 181, 160, 0.2);
+    }
+
+    .about__photo img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      object-position: center 35%;
+    }
+
+    .stat {
+      padding: 1.5rem;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(196, 181, 160, 0.2);
+      text-align: center;
+    }
+
+    .stat__value {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 500;
+      color: var(--bronze);
+      line-height: 1.2;
+    }
+
+    .stat__label {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      margin-top: 0.25rem;
+    }
+
+    .about__text p {
+      color: var(--text-secondary);
+      margin-bottom: 1rem;
+      font-size: 1.0625rem;
+    }
+
+    .about__text p:last-child { margin-bottom: 0; }
+
+    .about__locations {
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(196, 181, 160, 0.2);
+    }
+
+    .about__locations h4 {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .about__locations li {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      padding: 0.375rem 0;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .about__locations li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.85rem;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--bronze);
+    }
+
+    /* FAQ */
+    .faq {
+      background: var(--white);
+    }
+
+    .faq__list {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .faq__item {
+      border-bottom: 1px solid var(--ivory-dark);
+    }
+
+    .faq__question {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1.25rem 0;
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-align: left;
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      font-weight: 500;
+      color: var(--graphite);
+      transition: color var(--transition);
+    }
+
+    .faq__question:hover { color: var(--bronze); }
+
+    .faq__icon {
+      width: 24px;
+      height: 24px;
+      flex-shrink: 0;
+      color: var(--bronze);
+      transition: transform var(--transition);
+    }
+
+    .faq__item--open .faq__icon {
+      transform: rotate(45deg);
+    }
+
+    .faq__answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    .faq__item--open .faq__answer {
+      max-height: 400px;
+    }
+
+    .faq__answer-inner {
+      padding-bottom: 1.25rem;
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    /* CTA */
+    .cta {
+      background: linear-gradient(135deg, var(--anthracite) 0%, var(--graphite) 100%);
+      color: var(--ivory);
+      text-align: center;
+      padding: 5rem 0;
+    }
+
+    .cta h2 {
+      color: var(--ivory);
+      margin-bottom: 1rem;
+    }
+
+    .cta p {
+      font-size: 1.0625rem;
+      color: rgba(245, 240, 232, 0.7);
+      max-width: 480px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+    }
+
+    .cta__phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 500;
+      color: var(--beige-light);
+      margin-bottom: 1.5rem;
+      transition: color var(--transition);
+    }
+
+    .cta__phone:hover { color: var(--ivory); }
+
+    .cta__actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.875rem;
+    }
+
+    /* Footer */
+    .footer {
+      background: var(--anthracite);
+      color: rgba(245, 240, 232, 0.7);
+      padding: 3.5rem 0 2rem;
+    }
+
+    .footer__grid {
+      display: grid;
+      gap: 2rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .footer__brand .logo__name {
+      color: var(--ivory);
+      font-size: 1.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer__brand p {
+      font-size: 0.875rem;
+      line-height: 1.65;
+      max-width: 280px;
+    }
+
+    .footer__col h4 {
+      font-family: var(--font-display);
+      font-size: 1.125rem;
+      color: var(--ivory);
+      margin-bottom: 1rem;
+      font-weight: 500;
+    }
+
+    .footer__col li {
+      margin-bottom: 0.5rem;
+    }
+
+    .footer__col a,
+    .footer__col span {
+      font-size: 0.875rem;
+      transition: color var(--transition);
+    }
+
+    .footer__col a:hover { color: var(--beige-light); }
+
+    .footer__bottom {
+      padding-top: 2rem;
+      border-top: 1px solid rgba(196, 181, 160, 0.12);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.8125rem;
+      color: rgba(245, 240, 232, 0.4);
+    }
+
+    /* Floating call button */
+    .fab-call {
+      position: fixed;
+      bottom: 1.25rem;
+      right: 1.25rem;
+      z-index: 200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 56px;
+      height: 56px;
+      background: var(--bronze);
+      color: var(--white);
+      border-radius: 50%;
+      box-shadow: 0 4px 20px rgba(138, 115, 85, 0.45);
+      transition: background var(--transition), transform var(--transition), box-shadow var(--transition);
+    }
+
+    .fab-call:hover {
+      background: var(--bronze-light);
+      transform: scale(1.05);
+      box-shadow: 0 6px 28px rgba(138, 115, 85, 0.55);
+    }
+
+    .fab-call svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    /* Tablet */
+    @media (min-width: 640px) {
+      section { padding: 5.5rem 0; }
+
+      .benefits__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .services__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .testimonials__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .solution__steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer__grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Desktop */
+    @media (min-width: 900px) {
+      .nav { display: block; }
+      .header__phone { display: flex; }
+      .burger { display: none; }
+
+      .support__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .benefits__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .services__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .testimonials__grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .about__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .footer__grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+
+      .fab-call { display: none; }
+    }
+
+    @media (min-width: 1024px) {
+      .container { padding: 0 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Вечность — на главную">
+        <span class="logo__name">Вечность</span>
+        <span class="logo__tagline">Ритуальное бюро · Батайск</span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#support" class="nav__link">Поддержка</a></li>
+          <li><a href="#services" class="nav__link">Услуги</a></li>
+          <li><a href="#about" class="nav__link">О нас</a></li>
+          <li><a href="#faq" class="nav__link">Вопросы</a></li>
+          <li><a href="#contacts" class="nav__link">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a href="tel:+79286014679" class="header__phone">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+        </svg>
+        +7 (928) 601-46-79
+      </a>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Мобильная навигация" hidden>
+    <ul class="mobile-nav__list">
+      <li><a href="#support" class="mobile-nav__link">Поддержка</a></li>
+      <li><a href="#services" class="mobile-nav__link">Услуги</a></li>
+      <li><a href="#about" class="mobile-nav__link">О нас</a></li>
+      <li><a href="#faq" class="mobile-nav__link">Вопросы</a></li>
+      <li><a href="#contacts" class="mobile-nav__link">Контакты</a></li>
+    </ul>
+    <a href="tel:+79286014679" class="mobile-nav__phone">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+      </svg>
+      +7 (928) 601-46-79
+    </a>
+  </nav>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <img
+          src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1920&q=80"
+          alt="Спокойное небо на рассвете — символ покоя и памяти"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        >
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="container hero__content">
+        <div class="hero__badge reveal">
+          <span class="hero__badge-dot"></span>
+          Работаем круглосуточно, без выходных
+        </div>
+        <h1 class="display reveal reveal-delay-1">Рядом с&nbsp;вами в&nbsp;момент прощания</h1>
+        <p class="hero__subtitle reveal reveal-delay-2">
+          Ритуальное бюро «Вечность» берёт на&nbsp;себя все организационные заботы&nbsp;— 
+          спокойно, достойно и&nbsp;с&nbsp;уважением к&nbsp;вашей семье.
+        </p>
+        <div class="hero__actions reveal reveal-delay-3">
+          <a href="tel:+79286014679" class="btn btn--primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+            Получить консультацию
+          </a>
+          <a href="#services" class="btn btn--outline">Узнать подробнее</a>
+        </div>
+        <p class="hero__note reveal reveal-delay-4">Первая консультация — бесплатно. Выезд в&nbsp;течение часа.</p>
+      </div>
+    </section>
+
+    <!-- Support -->
+    <section class="support" id="support">
+      <div class="container">
+        <div class="support__grid">
+          <div class="support__image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1697926156905-c4fcd0504936?w=800&q=80"
+              alt="Длинные церковные свечи в православном храме"
+              width="800"
+              height="600"
+              loading="lazy"
+            >
+          </div>
+          <div class="support__text">
+            <p class="section-label reveal">Поддержка в трудную минуту</p>
+            <h2 class="display reveal reveal-delay-1">Мы понимаем, через что вы&nbsp;проходите</h2>
+            <p class="reveal reveal-delay-2">
+              Потеря близкого человека&nbsp;— это время, когда сложно принимать решения 
+              и&nbsp;разбираться в&nbsp;формальностях. Мы&nbsp;не&nbsp;будем торопить вас 
+              и&nbsp;не&nbsp;будем навязывать лишнего.
+            </p>
+            <p class="reveal reveal-delay-3">
+              Наши специалисты говорят спокойно и&nbsp;понятно, объясняют каждый шаг 
+              и&nbsp;остаются на&nbsp;связи столько, сколько вам нужно. Вы&nbsp;можете 
+              полностью доверить нам организацию&nbsp;— мы&nbsp;рядом.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solution -->
+    <section class="solution" id="solution">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label reveal">Как мы помогаем</p>
+          <h2 class="display reveal reveal-delay-1">«Вечность» берёт на&nbsp;себя все заботы</h2>
+          <p class="section-desc reveal reveal-delay-2">
+            От&nbsp;первого звонка до&nbsp;завершения церемонии&nbsp;— 
+            вы&nbsp;не&nbsp;остаётесь один на&nbsp;один с&nbsp;бюрократией и&nbsp;организацией.
+          </p>
+        </div>
+        <div class="solution__steps">
+          <article class="step reveal">
+            <span class="step__num">01</span>
+            <div>
+              <h3 class="step__title">Принимаем звонок и&nbsp;выезжаем к&nbsp;вам</h3>
+              <p class="step__text">Круглосуточно, в&nbsp;Батайске и&nbsp;Ростовской области. Помогаем с&nbsp;первыми шагами и&nbsp;сбором документов.</p>
+            </div>
+          </article>
+          <article class="step reveal reveal-delay-1">
+            <span class="step__num">02</span>
+            <div>
+              <h3 class="step__title">Согласовываем детали церемонии</h3>
+              <p class="step__text">Подбираем ритуальные принадлежности, транспорт, зал прощания. Все расходы озвучиваем заранее, без скрытых платежей.</p>
+            </div>
+          </article>
+          <article class="step reveal reveal-delay-2">
+            <span class="step__num">03</span>
+            <div>
+              <h3 class="step__title">Организуем прощание</h3>
+              <p class="step__text">Катафалк, прощальный зал, поминальная трапеза, кремация или захоронение&nbsp;— всё в&nbsp;одном месте, под ключ.</p>
+            </div>
+          </article>
+          <article class="step reveal reveal-delay-3">
+            <span class="step__num">04</span>
+            <div>
+              <h3 class="step__title">Сопровождаем после церемонии</h3>
+              <p class="step__text">Памятники, благоустройство могилы, оградки и&nbsp;мемориальные элементы. Помогаем сохранить память достойно.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits" id="benefits">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label reveal">Почему нам доверяют</p>
+          <h2 class="display reveal reveal-delay-1">Спокойствие в&nbsp;важный момент</h2>
+        </div>
+        <div class="benefits__grid">
+          <article class="benefit reveal">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3 class="benefit__title">Круглосуточно</h3>
+            <p class="benefit__text">Работаем 24/7, без выходных и&nbsp;перерывов. Звоните в&nbsp;любое время&nbsp;— мы&nbsp;ответим.</p>
+          </article>
+          <article class="benefit reveal reveal-delay-1">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3 class="benefit__title">Полный цикл</h3>
+            <p class="benefit__text">Все услуги в&nbsp;одном бюро: от&nbsp;оформления документов до&nbsp;установки памятника.</p>
+          </article>
+          <article class="benefit reveal reveal-delay-2">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="benefit__title">Прозрачные цены</h3>
+            <p class="benefit__text">Стоимость озвучиваем до&nbsp;начала работ. Никаких неожиданных доплат в&nbsp;процессе.</p>
+          </article>
+          <article class="benefit reveal reveal-delay-3">
+            <div class="benefit__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+              </svg>
+            </div>
+            <h3 class="benefit__title">Опытные специалисты</h3>
+            <p class="benefit__text">Спокойное общение, знание местных процедур и&nbsp;помощь с&nbsp;оформлением всех документов.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label reveal">Наши услуги</p>
+          <h2 class="display reveal reveal-delay-1">Всё необходимое&nbsp;— в&nbsp;одном месте</h2>
+          <p class="section-desc reveal reveal-delay-2">
+            Мы&nbsp;не&nbsp;навязываем лишнего. Расскажем о&nbsp;каждой услуге 
+            и&nbsp;поможем выбрать то, что нужно именно вашей семье.
+          </p>
+        </div>
+        <div class="services__grid">
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/3518606/2a000001783f35151a6041369cfde23309fe/XL" alt="Деревянный гроб — ритуальные принадлежности" loading="lazy" width="600" height="400">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Организация похорон под ключ</h3>
+              <p class="service-card__text">Полное сопровождение от&nbsp;документов до&nbsp;церемонии. Бесплатная первичная консультация.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4012648/2a000001783f353d5fd019a1b5e13204b471/XL" alt="Гранитный памятник с оградой, столом и лавочкой" loading="lazy" width="600" height="400" style="object-position: center 25%;">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Памятники и&nbsp;надгробия</h3>
+              <p class="service-card__text">Изготовление из&nbsp;гранита и&nbsp;мрамора. Проектирование, установка, гравировка.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4219774/2a00000178823bf2a6ac68ac0765fe1db8a6/XL" alt="Ритуальные принадлежности в салоне бюро" loading="lazy" width="600" height="400" style="object-position: center 30%;">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Ритуальные принадлежности</h3>
+              <p class="service-card__text">Гробы, венки, кресты, ритуальная одежда&nbsp;— всё необходимое для достойного прощания.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4234257/2a000001783f352cc787cb6f36939d469012/XL" alt="Специальный ритуальный транспорт — катафалк" loading="lazy" width="600" height="400">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Катафалк и&nbsp;спецтранспорт</h3>
+              <p class="service-card__text">Перевозка по&nbsp;Батайску и&nbsp;Ростовской области. Сопровождение процессии.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4012648/2a000001783f353d5fd019a1b5e13204b471/XL" alt="Благоустроенное захоронение с гранитной оградой" loading="lazy" width="600" height="400" style="object-position: center 65%;">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Копка могил и&nbsp;благоустройство</h3>
+              <p class="service-card__text">Подготовка места захоронения, озеленение, уход за&nbsp;могилой.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4219774/2a00000178823bf2a6ac68ac0765fe1db8a6/XL" alt="Ритуальные венки — подготовка к прощальной церемонии" loading="lazy" width="600" height="400" style="object-position: center 12%;">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Прощальный зал и&nbsp;поминки</h3>
+              <p class="service-card__text">Организация прощальной церемонии и&nbsp;поминальной трапезы в&nbsp;спокойной обстановке.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4234257/2a00000178823e8102ed63f7212f71f6132a/XL" alt="Гранитная лампада и урна для праха — услуги крематория" loading="lazy" width="600" height="400">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Услуги крематория</h3>
+              <p class="service-card__text">Организация кремации, оформление документов, помощь в&nbsp;выборе урны.</p>
+            </div>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="service-card__img">
+              <img src="https://avatars.mds.yandex.net/get-altay/4012648/2a000001788240308268d2071f377079b47f/XL" alt="Оградка для могилы — образец металлической ограды" loading="lazy" width="600" height="400" style="object-position: left center;">
+            </div>
+            <div class="service-card__body">
+              <h3 class="service-card__title">Оградки, столы, лавочки</h3>
+              <p class="service-card__text">Мемориальные элементы для могилы: ограды, столики, скамейки из&nbsp;качественных материалов.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label reveal">Отзывы</p>
+          <h2 class="display reveal reveal-delay-1">Слова тех, кому мы&nbsp;помогли</h2>
+          <p class="section-desc reveal reveal-delay-2">
+            Мы&nbsp;ценим доверие каждой семьи и&nbsp;относимся к&nbsp;нему с&nbsp;благодарностью.
+          </p>
+        </div>
+        <div class="testimonials__grid">
+          <blockquote class="testimonial reveal">
+            <p class="testimonial__quote">
+              Позвонили ночью&nbsp;— приехали быстро, всё объяснили спокойно и&nbsp;без&nbsp;давления. 
+              Семья смогла сосредоточиться друг на&nbsp;друге, а&nbsp;не&nbsp;на&nbsp;бумагах.
+            </p>
+            <cite class="testimonial__author">— Семья из&nbsp;Батайска</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal reveal-delay-1">
+            <p class="testimonial__quote">
+              Организовали всё под ключ: от&nbsp;документов до&nbsp;памятника. 
+              Цены назвали сразу, ничего лишнего не&nbsp;навязывали. Благодарны за&nbsp;чуткость.
+            </p>
+            <cite class="testimonial__author">— Родственники покойного</cite>
+          </blockquote>
+          <blockquote class="testimonial reveal reveal-delay-2">
+            <p class="testimonial__quote">
+              Помогли с&nbsp;оформлением бесплатного захоронения, хотя мы&nbsp;даже не&nbsp;знали о&nbsp;такой возможности. 
+              Вели нас за&nbsp;руку на&nbsp;каждом этапе.
+            </p>
+            <cite class="testimonial__author">— Близкие усопшего, Ростовская область</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container">
+        <div class="about__grid">
+          <div>
+            <p class="section-label reveal">О компании</p>
+            <h2 class="display reveal reveal-delay-1">Миссия «Вечности»&nbsp;— достойная память</h2>
+            <div class="about__text">
+              <p class="reveal reveal-delay-2">
+                Ритуальное бюро «Вечность» работает в&nbsp;Батайске и&nbsp;обслуживает 
+                жителей Ростовской области. Мы&nbsp;создали пространство, где можно 
+                получить все необходимые услуги&nbsp;— без&nbsp;спешки, без&nbsp;лишних 
+                поездок и&nbsp;без&nbsp;непонятных расходов.
+              </p>
+              <p class="reveal reveal-delay-3">
+                Наша работа&nbsp;— не&nbsp;просто организация церемонии. 
+                Это поддержка семьи в&nbsp;самый трудный момент, когда важнее всего 
+                спокойствие, ясность и&nbsp;уважение к&nbsp;памяти близкого человека.
+              </p>
+            </div>
+            <div class="about__locations reveal reveal-delay-4">
+              <h4>Наши офисы в&nbsp;Батайске</h4>
+              <ul>
+                <li>ул.&nbsp;Луначарского, 117Б&nbsp;— основной офис</li>
+                <li>ул.&nbsp;Куйбышева, 140А</li>
+                <li>ул.&nbsp;Энгельса, 161</li>
+              </ul>
+            </div>
+          </div>
+          <div class="about__visual reveal">
+            <div class="about__photo">
+              <img
+                src="https://avatars.mds.yandex.net/get-altay/11277832/2a000001910171faaf99e063894dd02137fc/XL"
+                alt="Ритуальное бюро «Вечность» — офис в Батайске, ул. Луначарского"
+                loading="lazy"
+                width="600"
+                height="400"
+              >
+            </div>
+            <div class="about__stats">
+            <div class="stat">
+              <div class="stat__value">24/7</div>
+              <div class="stat__label">Режим работы</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">3</div>
+              <div class="stat__label">Офиса в&nbsp;Батайске</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">8+</div>
+              <div class="stat__label">Направлений услуг</div>
+            </div>
+            <div class="stat">
+              <div class="stat__value">0 ₽</div>
+              <div class="stat__label">Первая консультация</div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <p class="section-label reveal">Частые вопросы</p>
+          <h2 class="display reveal reveal-delay-1">Ответы на&nbsp;важные вопросы</h2>
+        </div>
+        <div class="faq__list">
+
+          <div class="faq__item reveal">
+            <button class="faq__question" aria-expanded="false">
+              Что делать в&nbsp;первые часы после смерти близкого?
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                Позвоните нам по&nbsp;номеру +7&nbsp;(928)&nbsp;601-46-79&nbsp;— мы&nbsp;подскажем порядок действий. 
+                В&nbsp;первую очередь нужно вызвать врача для констатации смерти и&nbsp;получить медицинское 
+                свидетельство. Мы&nbsp;поможем с&nbsp;дальнейшим оформлением и&nbsp;организацией, 
+                вы&nbsp;можете не&nbsp;разбираться в&nbsp;этом самостоятельно.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal reveal-delay-1">
+            <button class="faq__question" aria-expanded="false">
+              Какие документы нужны для организации похорон?
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                Основные документы: медицинское свидетельство о&nbsp;смерти, паспорт усопшего, 
+                паспорт заявителя. При необходимости&nbsp;— документы для льготного или бесплатного 
+                захоронения. Наш специалист составит полный список под вашу ситуацию и&nbsp;поможет 
+                с&nbsp;оформлением в&nbsp;ЗАГСе.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal reveal-delay-2">
+            <button class="faq__question" aria-expanded="false">
+              Сколько стоят похороны?
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                Стоимость зависит от&nbsp;выбранных услуг: тип захоронения, ритуальные принадлежности, 
+                транспорт, зал прощания. Мы&nbsp;составляем смету до&nbsp;начала работ и&nbsp;озвучиваем 
+                каждую позицию. Существуют базовые пакеты и&nbsp;варианты для разного бюджета&nbsp;— 
+                обсудим это на&nbsp;бесплатной консультации.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal reveal-delay-3">
+            <button class="faq__question" aria-expanded="false">
+              Как заказать памятник?
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                Обратитесь в&nbsp;любой из&nbsp;наших офисов или позвоните нам. 
+                Мы&nbsp;покажем образцы материалов (гранит, мрамор), поможем с&nbsp;эскизом 
+                и&nbsp;гравировкой, согласуем сроки изготовления и&nbsp;установки. 
+                Памятник можно заказать отдельно или в&nbsp;рамках полного сопровождения.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq__item reveal reveal-delay-4">
+            <button class="faq__question" aria-expanded="false">
+              Работаете&nbsp;ли вы&nbsp;с&nbsp;бесплатным захоронением?
+              <svg class="faq__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+              </svg>
+            </button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">
+                Да. Мы&nbsp;помогаем оформить документы для бесплатного захоронения 
+                (для пенсионеров, инвалидов, ветеранов и&nbsp;других льготных категорий). 
+                Расскажем, на&nbsp;какие виды помощи вы&nbsp;имеете право, и&nbsp;возьмём 
+                на&nbsp;себя взаимодействие с&nbsp;соответствующими органами.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <h2 class="display reveal">Позвоните&nbsp;— мы&nbsp;рядом 24/7</h2>
+        <p class="reveal reveal-delay-1">
+          Не&nbsp;обязательно знать все детали прямо сейчас. 
+          Просто позвоните&nbsp;— мы&nbsp;выслушаем, ответим на&nbsp;вопросы 
+          и&nbsp;поможем с&nbsp;первым шагом.
+        </p>
+        <a href="tel:+79286014679" class="cta__phone reveal reveal-delay-2">
+          +7 (928) 601-46-79
+        </a>
+        <div class="cta__actions reveal reveal-delay-3">
+          <a href="tel:+79286014679" class="btn btn--primary">Позвонить</a>
+          <a href="https://ritualnie-uslugi-bataysk.clients.site/" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Написать в&nbsp;мессенджер</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contacts">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="logo">
+            <span class="logo__name">Вечность</span>
+          </div>
+          <p>
+            Ритуальное бюро полного цикла в&nbsp;Батайске. 
+            Помощь в&nbsp;организации достойного прощания.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Контакты</h4>
+          <ul>
+            <li>
+              <a href="tel:+79286014679">+7 (928) 601-46-79</a>
+            </li>
+            <li><span>Круглосуточно, без выходных</span></li>
+            <li>
+              <a href="https://ritualnie-uslugi-bataysk.clients.site/" target="_blank" rel="noopener noreferrer">
+                Telegram / WhatsApp
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Адреса</h4>
+          <ul>
+            <li>
+              <a href="https://yandex.ru/maps/org/vechnost/36665314174" target="_blank" rel="noopener noreferrer">
+                ул.&nbsp;Луначарского, 117Б, Батайск
+              </a>
+            </li>
+            <li><span>ул.&nbsp;Куйбышева, 140А</span></li>
+            <li><span>ул.&nbsp;Энгельса, 161</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>&copy; 2026 Ритуальное бюро «Вечность». Батайск, Ростовская область.</span>
+        <span>
+          <a href="https://yandex.ru/maps/org/vechnost/36665314174" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Call Button (mobile) -->
+  <a href="tel:+79286014679" class="fab-call" aria-label="Позвонить: +7 (928) 601-46-79">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+      <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+    </svg>
+  </a>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Header scroll shadow */
+      var header = document.getElementById('header');
+      window.addEventListener('scroll', function () {
+        header.classList.toggle('header--scrolled', window.scrollY > 20);
+      }, { passive: true });
+
+      /* Mobile menu */
+      var burger = document.getElementById('burger');
+      var mobileNav = document.getElementById('mobileNav');
+      var mobileLinks = mobileNav.querySelectorAll('a');
+
+      function closeMenu() {
+        burger.classList.remove('burger--open');
+        mobileNav.classList.remove('mobile-nav--open');
+        burger.setAttribute('aria-expanded', 'false');
+        mobileNav.hidden = true;
+        document.body.style.overflow = '';
+      }
+
+      function openMenu() {
+        burger.classList.add('burger--open');
+        mobileNav.classList.add('mobile-nav--open');
+        burger.setAttribute('aria-expanded', 'true');
+        mobileNav.hidden = false;
+        document.body.style.overflow = 'hidden';
+      }
+
+      burger.addEventListener('click', function () {
+        if (mobileNav.classList.contains('mobile-nav--open')) {
+          closeMenu();
+        } else {
+          openMenu();
+        }
+      });
+
+      mobileLinks.forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+
+      /* IntersectionObserver — reveal animations */
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, {
+          threshold: 0.12,
+          rootMargin: '0px 0px -40px 0px'
+        });
+
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add('visible');
+        });
+      }
+
+      /* FAQ accordion */
+      var faqItems = document.querySelectorAll('.faq__item');
+      faqItems.forEach(function (item) {
+        var btn = item.querySelector('.faq__question');
+        btn.addEventListener('click', function () {
+          var isOpen = item.classList.contains('faq__item--open');
+          faqItems.forEach(function (other) {
+            other.classList.remove('faq__item--open');
+            other.querySelector('.faq__question').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('faq__item--open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+
+      /* Trigger hero animations immediately */
+      window.addEventListener('load', function () {
+        document.querySelectorAll('.hero .reveal').forEach(function (el) {
+          el.classList.add('visible');
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
